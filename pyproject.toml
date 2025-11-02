@@ -1,0 +1,23 @@
+[project]
+name = "app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.120.4",
+    "uvicorn==0.38.0",
+    "python-dotenv==1.2.1",
+    "llama-index==0.14.7",
+    "llama-index-readers-file==0.5.4",
+    "llama-index-readers-web==0.5.5",
+    "llama-index-readers-youtube-transcript==0.4.1",
+    "llama-index-embeddings-google-genai==0.3.1",
+    "llama-index-vector-stores-azureaisearch==0.4.2",
+    "llama-index-storage-kvstore-redis==0.4.1",
+    "unstructured[all-docs]==0.18.15",
+    "azure-search-documents==11.6.0",
+    "azure-core==1.36.0",
+    "redis==5.3.1",
+    "youtube-transcript-api==1.2.3"
+]
